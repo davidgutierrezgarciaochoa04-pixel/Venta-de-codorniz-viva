@@ -18,4 +18,4 @@ Abre el archivo `index.html` en tu navegador para visualizar la web.
 
 ## Autor
 
-Proyecto creado por [tu nombre]
+Proyecto creado por David
